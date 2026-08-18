@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday emyy ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+<section id="landing" class="screen active"><div class="hero-card glass">
+<div class="eyebrow">A little surprise for emyy</div>
+<h1 id="welcomeMessage"></h1>
+<p>Open it on 23/08/2026 🎂</p>
+<button id="startBtn" class="primary-btn">Start the surprise →</button>
+</div></section>
+
+<section id="envelope" class="screen"><div class="section-copy"><div class="eyebrow">Step 1</div><h2>Open the envelope</h2><p>Tap the envelope once.</p></div>
+<button id="envelopeBox" class="envelope-wrap" aria-label="Open envelope"><div class="envelope"><div class="envelope-back"></div><div class="envelope-paper"></div><div class="envelope-front"></div><div class="envelope-flap"></div><div class="seal">❤</div></div></button></section>
+
+<section id="passwordScreen" class="screen"><div class="auth-card glass"><div class="lock-icon">🔒</div><div class="eyebrow">Private memory</div><h2>Enter the secret password</h2><input type="password" id="passwordInput" placeholder="Enter password" autocomplete="off"><button id="passwordBtn" class="primary-btn">Unlock</button><div id="passwordError" class="error-message"></div></div></section>
+
+<section id="timelineScreen" class="screen scrollable"><div class="section-copy centered"><div class="eyebrow">Step 2</div><h2>Our special dates ❤️</h2><p>تواريخ وذكريات مش هننساها.</p></div><div id="timeline" class="timeline"></div><button id="timelineNext" class="primary-btn">Next →</button></section>
+
+<section id="galleryScreen" class="screen scrollable"><div class="section-copy centered"><div class="eyebrow">Step 3</div><h2>Our memories</h2></div><div class="gallery-shell"><button class="gallery-nav prev" id="galleryPrev">‹</button><div id="gallery" class="gallery-stage"></div><button class="gallery-nav next" id="galleryNext">›</button></div><div id="galleryDots" class="gallery-dots"></div><button id="galleryNextSection" class="primary-btn">Next memory →</button></section>
+
+<section id="videoScreen" class="screen"><div class="section-copy centered"><div class="eyebrow">Step 4</div><h2>Little videos for you</h2></div><div class="video-frame glass"><video id="loveVideo" controls playsinline></video><div id="videoCaption" class="videoCaption"></div></div><div class="video-nav"><button id="videoPrev" class="secondary-btn">‹</button><span id="videoCount"></span><button id="videoNextBtn" class="secondary-btn">›</button></div><button id="videoNext" class="primary-btn">Continue →</button></section>
+
+<section id="letterScreen" class="screen"><div class="letter-card glass"><div class="eyebrow">A letter from Hassan to emyy ❤️</div><div class="letter-body" id="typewriter"></div><span class="cursor">▋</span><button id="letterNext" class="primary-btn hidden">Finish ❤️</button></div></section>
+
+<section id="finalScreen" class="screen"><div class="final-card glass"><div class="eyebrow">For you</div><div class="bigHeart">❤</div><h2>Happy Birthday Emyyyyyy</h2><p class="love-final">I Love You 💗💗💗</p><button id="replayBtn" class="secondary-btn">Replay ↻</button></div></section>
+</main>
+<div id="floatingHearts"></div>
+<div id="musicPlayer" class="music-player glass"><div class="music-meta"><span class="music-dot"></span><span>Our song</span></div><div class="music-controls"><button id="playMusic">▶</button><button id="pauseMusic">Ⅱ</button><button id="muteMusic">🔊</button><input type="range" id="volumeControl" min="0" max="1" step="0.05" value="0.7"></div></div>
+<audio id="bgMusic" loop preload="auto" src="assets/music/background.mp3"></audio>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
